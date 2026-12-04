@@ -8,7 +8,7 @@ docker-compose version
 
 
 ------------------------------------------------------------------------------------------------------------------
-ex 1)....this is not connet to thi meetho im aise hiadd kara
+ex 1)....this is not connet clone repositsry lo image m larne la patten
 FROM ubuntu
 RUN apt update -y
 RUN apt install apache2 -y
