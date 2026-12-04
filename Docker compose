@@ -12,6 +12,10 @@ services:
    image: internetbamking:v1
    ports:
      - "81:80"
+internetbanking:
+   image: mobilebamking:v1
+   ports:
+     - "82:80"
 same like this all
 ------------------------------------------------------------------------------------------------------------------
 ex 1)....this is not connet clone repositsry lo image m larne la patten
