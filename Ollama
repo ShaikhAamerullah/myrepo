@@ -1,0 +1,44 @@
+thisnis like a chatGPT
+you installing bigar machen like 16gb 
+
+-------------------------------------------------------------
+Install Ollama
+-------------
+
+curl -fsSL https://ollama.com/install.sh | sh
+
+ollama --version
+
+systemctl enable ollama
+systemctl start ollama
+
+systemctl status ollama
+
+
+Pull AI Model
+-----------
+
+ollama pull llama3
+
+ollama list
+
+Test Ollama
+-----------
+ollama run llama3
+
+Why is my Kubernetes pod in CrashLoopBackOff?
+
+bye
+
+
+Configure Ollama Backend
+--------------------
+
+k8sgpt auth add \
+  --backend ollama \
+  --model llama3 \
+  --baseurl http://localhost:11434
+
+k8sgpt auth list
+
+k8sgpt analyze --explain
